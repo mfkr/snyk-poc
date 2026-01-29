@@ -1,5 +1,5 @@
 # Use Alpine Linux
-FROM alpine:latest
+FROM alpine:3.23.3
 
 # Declare maintainer
 MAINTAINER Muhammad Zamroni <halo@matriphe.com>
